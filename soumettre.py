@@ -91,6 +91,9 @@ def main() -> int:
             page = nav.new_context(storage_state=json.loads(os.environ.get("SESSION") or "{}") or None, locale="fr-FR",
                                    viewport={"width": 1280, "height": 900}).new_page()
             print("essai :", soumettre(page, essai_campagne, "https://www.tiktok.com/@essai/video/1", essai=True))
+            corps = page.locator("body").inner_text()
+            print("connecté :", not re.search(r"Se connecter|Sign in|Log in", corps), "| boutons :",
+                  [b.inner_text().strip()[:30] for b in page.locator("button:visible").all()][:15])
             page.screenshot(path=str(ICI / "capture_essai.png"), full_page=True)
             nav.close()
         return 0
