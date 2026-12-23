@@ -1,7 +1,7 @@
 """Robot de soumission : tourne sur GitHub Actions (gratuit), même PC éteint.
 
 a_soumettre.json (rempli par AZ Clipper) : [{"cle", "campagne": lien de la campagne, "tiktok": id Zernio, "titre"}].
-30 min après la publication du TikTok, le robot ouvre le lien de la campagne avec ta session enregistrée,
+Dès que le TikTok est publié, le robot ouvre le lien de la campagne avec ta session enregistrée,
 trouve la case du lien, colle le lien du TikTok et clique sur Soumettre. Une seule fois par clip.
 Secrets : ZERNIO (clé), SESSION (ta connexion aux plateformes, fichier session.json). ESSAI=1 : ne clique pas le dernier bouton.
 """
@@ -16,7 +16,7 @@ import requests
 
 ICI = Path(__file__).parent
 LISTE = ICI / "a_soumettre.json"
-ATTENTE = timedelta(minutes=30)
+ATTENTE = timedelta(minutes=1)  # les campagnes veulent le lien DANS les 30 min après la publication
 CHAMP = re.compile(r"lien|link|url|tiktok|http|vid[ée]o|post", re.I)
 OUVRIR = re.compile(r"soumettre|submit|envoyer|ajouter|add|upload|participer", re.I)
 VALIDER = re.compile(r"soumettre|submit|envoyer|send|confirmer|confirm|valider|post", re.I)
@@ -94,7 +94,6 @@ def main() -> int:
             corps = page.locator("body").inner_text()
             print("connecté :", not re.search(r"Se connecter|Sign in|Log in", corps), "| boutons :",
                   [b.inner_text().strip()[:30] for b in page.locator("button:visible").all()][:15])
-            page.screenshot(path=str(ICI / "capture_essai.png"), full_page=True)
             nav.close()
         return 0
     liste = json.loads(LISTE.read_text(encoding="utf-8")) if LISTE.exists() else []
@@ -120,7 +119,6 @@ def main() -> int:
                     res = soumettre(page, x["campagne"], lien, essai)
                 except Exception as e:
                     res = f"erreur : {str(e)[:150]}"
-                page.screenshot(path=str(ICI / f"capture_{re.sub(r'[^\w]', '_', x['cle'])}.png"))
                 page.close()
                 x.update(lien=lien, resultat=res, essais=x.get("essais", 0) + 1, quand=maintenant.isoformat(timespec="minutes"))
                 x["fait"] = res == "ok" or x["essais"] >= 3  # 3 essais maximum, jamais de doublon
