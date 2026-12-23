@@ -1,0 +1,33 @@
+name: Soumettre les clips
+on:
+  schedule:
+    - cron: "*/30 * * * *"  # toutes les 30 min : reste dans les 2000 min gratuites par mois du dépôt privé
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: soumettre
+jobs:
+  soumettre:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rien à faire ?
+        id: vide
+        run: python3 -c "import json,sys; l=json.load(open('a_soumettre.json')); sys.exit(0 if any(not x.get('fait') for x in l) else 1)" && echo go=1 >> $GITHUB_OUTPUT || true
+      - if: steps.vide.outputs.go == '1'
+        run: pip install playwright requests && python -m playwright install --with-deps chromium
+      - if: steps.vide.outputs.go == '1'
+        env:
+          ZERNIO: ${{ secrets.ZERNIO }}
+          SESSION: ${{ secrets.SESSION }}
+        run: python soumettre.py
+      - if: steps.vide.outputs.go == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: captures
+          path: capture_*.png
+          if-no-files-found: ignore
+      - if: steps.vide.outputs.go == '1'
+        run: |
+          git config user.name robot && git config user.email robot@users.noreply.github.com
+          git add a_soumettre.json && git commit -m "soumissions" && git pull --rebase && git push || true
