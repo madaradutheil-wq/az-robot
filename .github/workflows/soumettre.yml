@@ -1,7 +1,7 @@
 name: Soumettre les clips
 on:
   schedule:
-    - cron: "*/30 * * * *"  # toutes les 30 min : reste dans les 2000 min gratuites par mois du dépôt privé
+    - cron: "*/5 * * * *"  # toutes les 5 min (dépôt public : minutes illimitées) ; GitHub peut avoir quelques minutes de retard
   workflow_dispatch:
     inputs:
       essai_campagne:
@@ -28,12 +28,6 @@ jobs:
           SESSION: ${{ secrets.SESSION }}
           ESSAI_CAMPAGNE: ${{ inputs.essai_campagne }}
         run: python soumettre.py
-      - if: steps.vide.outputs.go == '1'
-        uses: actions/upload-artifact@v4
-        with:
-          name: captures
-          path: capture_*.png
-          if-no-files-found: ignore
       - if: steps.vide.outputs.go == '1'
         run: |
           git config user.name robot && git config user.email robot@users.noreply.github.com
