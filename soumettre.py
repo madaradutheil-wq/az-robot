@@ -116,12 +116,12 @@ def main() -> int:
             for x, lien in prets:
                 page = ctx.new_page()
                 try:
-                    res = soumettre(page, x["campagne"], lien, essai)
+                    res = soumettre(page, x["campagne"], lien, essai or bool(x.get("essai")))  # "essai": remplit sans cliquer
                 except Exception as e:
                     res = f"erreur : {str(e)[:150]}"
                 page.close()
                 x.update(lien=lien, resultat=res, essais=x.get("essais", 0) + 1, quand=maintenant.isoformat(timespec="minutes"))
-                x["fait"] = res == "ok" or x["essais"] >= 3  # 3 essais maximum, jamais de doublon
+                x["fait"] = res in ("ok", "essai") or x["essais"] >= 3  # 3 essais maximum, jamais de doublon
                 print(x["cle"], res)
             nav.close()
     LISTE.write_text(json.dumps(liste, ensure_ascii=False, indent=1), encoding="utf-8")
