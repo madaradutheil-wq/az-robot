@@ -2,3 +2,4 @@ session.json
 capture_*.png
 __pycache__/
 configurer*
+profil/

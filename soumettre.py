@@ -84,6 +84,16 @@ def soumettre(page, campagne: str, lien: str, essai: bool = False) -> str:
 
 def main() -> int:
     from playwright.sync_api import sync_playwright
+    essai_campagne = os.environ.get("ESSAI_CAMPAGNE", "").strip()
+    if essai_campagne:  # bouton « Run workflow » : remplit sans jamais cliquer sur Soumettre, et prend une capture
+        with sync_playwright() as pw:
+            nav = pw.chromium.launch()
+            page = nav.new_context(storage_state=json.loads(os.environ.get("SESSION") or "{}") or None, locale="fr-FR",
+                                   viewport={"width": 1280, "height": 900}).new_page()
+            print("essai :", soumettre(page, essai_campagne, "https://www.tiktok.com/@essai/video/1", essai=True))
+            page.screenshot(path=str(ICI / "capture_essai.png"), full_page=True)
+            nav.close()
+        return 0
     liste = json.loads(LISTE.read_text(encoding="utf-8")) if LISTE.exists() else []
     essai = os.environ.get("ESSAI") == "1"
     maintenant = datetime.now(timezone.utc)
