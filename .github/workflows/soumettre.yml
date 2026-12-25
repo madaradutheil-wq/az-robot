@@ -2,6 +2,7 @@ name: Soumettre les clips
 on:
   schedule:
     - cron: "*/5 * * * *"  # toutes les 5 min (dépôt public : minutes illimitées) ; GitHub peut avoir quelques minutes de retard
+  push:  # un nouveau clip envoyé par le PC réveille le robot tout de suite
   workflow_dispatch:
     inputs:
       essai_campagne:
