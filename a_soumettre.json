@@ -11,7 +11,12 @@
   "quand": "2026-12-25T13:49+00:00",
   "fait": true,
   "reel": {
-   "id": "6b2c39c9786341fa96bb8a9c"
+   "id": "6b2c39c9786341fa96bb8a9c",
+   "lien": "https://www.instagram.com/reel/DhTrfOJP0L4/",
+   "resultat": "essai",
+   "essais": 1,
+   "quand": "2026-12-25T15:36+00:00",
+   "fait": true
   }
  },
  {
@@ -19,41 +24,59 @@
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e6951a39b47758d7ecfe1",
   "titre": "Fuite en direct",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6a1092eb439455c72de2"
+  }
  },
  {
   "cle": "5c357ee9:1",
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e6970a39b47758d7ed03e",
   "titre": "LeBron vs MJ",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6a2d2a2a00beb8c9e3a6"
+  }
  },
  {
   "cle": "5c357ee9:2",
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e6990db7203a7eb5574ce",
   "titre": "Hook puissant !",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6a4c7cee2f6237082aaa"
+  }
  },
  {
   "cle": "5c357ee9:3",
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e69b0139624adf110752e",
   "titre": "Airpunt Clash!",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6a6ac1db8f416e27bfb3"
+  }
  },
  {
   "cle": "5c357ee9:4",
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e69d172612864114443e1",
   "titre": "Clash de shorts",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6a8afb476fc564ecb5f8"
+  }
  },
  {
   "cle": "5c357ee9:5",
   "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
   "tiktok": "6b2e69f27261286411444467",
   "titre": "Chasseur de trucs",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2e6aaaa17fdbb709eade9b"
+  }
  }
 ]
