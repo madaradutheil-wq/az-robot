@@ -84,7 +84,8 @@ def soumettre(page, campagne: str, lien: str, essai: bool = False) -> str:
     if essai:
         return "essai"
     for c in _visibles(zone.locator("input[type=checkbox]")):  # « J'ai lu les exigences… »
-        c.check()
+        if not c.is_checked():
+            c.evaluate("e => e.click()")  # la vraie case est cachée sous un dessin : un clic à la souris échoue
     for _ in range(10):  # le site vérifie le lien avant d'activer le bouton
         b = _bouton(zone, VALIDER)
         if b:
@@ -93,7 +94,7 @@ def soumettre(page, campagne: str, lien: str, essai: bool = False) -> str:
     if not b:
         return "le site refuse ce lien (TikTok pas lié à ton compte, ou publié il y a plus de 30 min)"
     avant = set(page.locator("body").inner_text().splitlines())
-    b.click()
+    b.evaluate("e => e.click()")  # passe même si le bandeau des cookies est devant
     page.wait_for_timeout(5000)
     nouveau = "\n".join(l for l in page.locator("body").inner_text().splitlines() if l not in avant)
     vide = not champ.is_visible() or not champ.input_value()
@@ -132,7 +133,7 @@ def passage(liste: list) -> bool:
                 page.close()
                 x.update(lien=lien, resultat=res, essais=x.get("essais", 0) + 1, quand=maintenant.isoformat(timespec="minutes"))
                 # après le clic on ne réessaie jamais : ça ferait une double soumission
-                x["fait"] = res in ("ok", "essai", SANS_CONFIRMATION) or x["essais"] >= 3
+                x["fait"] = res in ("ok", "essai", SANS_CONFIRMATION) or x["essais"] >= 10  # toutes les 2 min : couvre les 30 min autorisées
                 bientot = bientot or not x["fait"]
                 print(f"::notice::{x['cle']} {res}")
             nav.close()
