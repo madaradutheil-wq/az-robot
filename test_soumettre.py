@@ -19,6 +19,27 @@ b.onclick=()=>{if(b.getAttribute('aria-disabled')=='true')return;document.body.d
 REFUS = FENETRE.replace("c.onchange", "c.onclick=()=>0;window.x")
 RIEN = "<h1>Connecte-toi</h1><a href=#>Se connecter</a>"
 
+# Reels : même heure et même légende que le TikTok, jamais un autre ; la fusion garde les clips ajoutés par le PC
+def _p(i, pf, h, txt, etat="scheduled"):
+    return {"_id": i, "status": etat, "scheduledFor": h, "content": txt, "platforms": [{"platform": pf}]}
+
+
+class _R:
+    ok = True
+
+    def json(self):
+        return {"posts": [_p("t1", "tiktok", "18h", "a"), _p("r1", "instagram", "18h", "a "), _p("t2", "tiktok", "21h", "b"),
+                          _p("r2", "instagram", "21h", "autre"), _p("t3", "tiktok", "22h", "c"), _p("r3", "instagram", "22h", "c", "cancelled")]}
+
+
+vrai_get, s.requests.get = s.requests.get, lambda *a, **k: _R()
+l = [{"cle": f"k:{i}", "tiktok": f"t{i}"} for i in (1, 2, 3)]
+s.trouver_reels("x", l)
+s.requests.get = vrai_get
+assert [x.get("reel") for x in l] == [{"id": "r1"}, None, None], l
+assert s.fusion([{"cle": "a", "campagne": "neuf"}, {"cle": "b"}], [{"cle": "a", "campagne": "vieux", "fait": True}]) == [
+    {"cle": "a", "campagne": "neuf", "fait": True}, {"cle": "b"}]
+
 t = Path(tempfile.mkdtemp())
 with sync_playwright() as pw:
     nav = pw.chromium.launch(channel="chrome")  # Chrome du PC ; sur GitHub le robot a son propre Chromium
