@@ -198,7 +198,10 @@
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b302fb87f30d7c9bb0fb196",
   "titre": "He's cooking this squad 😳",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3030e38f4ac1a3e711f15d"
+  }
  },
  {
   "cle": "12447f69:1",
