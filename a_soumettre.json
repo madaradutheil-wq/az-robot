@@ -86,8 +86,18 @@
   "titre": "Game intro",
   "essai": false,
   "reel": {
-   "id": "6b2fb292cfd0c366ed35b2f3"
-  }
+   "id": "6b2fb292cfd0c366ed35b2f3",
+   "lien": "https://www.instagram.com/reel/DhaoWoSBxft/",
+   "resultat": "ok",
+   "essais": 1,
+   "quand": "2026-12-26T15:05+00:00",
+   "fait": true
+  },
+  "lien": "https://www.tiktok.com/@az.1.87/video/7723628632156966177",
+  "resultat": "ok",
+  "essais": 1,
+  "quand": "2026-12-26T15:05+00:00",
+  "fait": true
  },
  {
   "cle": "essai-aero:0",
