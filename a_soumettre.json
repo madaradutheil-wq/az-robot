@@ -192,5 +192,47 @@
   "essais": 1,
   "quand": "2026-12-26T21:04+00:00",
   "fait": true
+ },
+ {
+  "cle": "12447f69:0",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b302fb87f30d7c9bb0fb196",
+  "titre": "He's cooking this squad 😳",
+  "essai": false
+ },
+ {
+  "cle": "12447f69:1",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b302ff00fb17f429332a273",
+  "titre": "30 bomb solo vs squads 🔥",
+  "essai": false
+ },
+ {
+  "cle": "12447f69:2",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30302810b7dc3b882f0a2e",
+  "titre": "Can he win with 16 HP? 😳",
+  "essai": false
+ },
+ {
+  "cle": "12447f69:3",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b303061bfd5dd9a07193541",
+  "titre": "It couldn't get any worse… 😭",
+  "essai": false
+ },
+ {
+  "cle": "12447f69:4",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30308710b7dc3b882f0b83",
+  "titre": "Double kill solo vs squad 🔥",
+  "essai": false
+ },
+ {
+  "cle": "12447f69:5",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b3030ade14cfd6c03232585",
+  "titre": "Back to back 30 bombs 🏆",
+  "essai": false
  }
 ]
