@@ -78,35 +78,5 @@
   "essais": 1,
   "quand": "2026-12-26T10:34+00:00",
   "fait": true
- },
- {
-  "cle": "5c357ee9:3",
-  "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
-  "tiktok": "6b2e69b0139624adf110752e",
-  "titre": "Airpunt Clash!",
-  "essai": false,
-  "reel": {
-   "id": "6b2e6a6ac1db8f416e27bfb3"
-  }
- },
- {
-  "cle": "5c357ee9:4",
-  "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
-  "tiktok": "6b2e69d172612864114443e1",
-  "titre": "Clash de shorts",
-  "essai": false,
-  "reel": {
-   "id": "6b2e6a8afb476fc564ecb5f8"
-  }
- },
- {
-  "cle": "5c357ee9:5",
-  "campagne": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
-  "tiktok": "6b2e69f27261286411444467",
-  "titre": "Chasseur de trucs",
-  "essai": false,
-  "reel": {
-   "id": "6b2e6aaaa17fdbb709eade9b"
-  }
  }
 ]
