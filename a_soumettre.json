@@ -66,8 +66,18 @@
   "titre": "Hook puissant !",
   "essai": false,
   "reel": {
-   "id": "6b2e6a4c7cee2f6237082aaa"
-  }
+   "id": "6b2e6a4c7cee2f6237082aaa",
+   "lien": "https://www.instagram.com/reel/DhaJK5khgYo/",
+   "resultat": "ok",
+   "essais": 1,
+   "quand": "2026-12-26T10:33+00:00",
+   "fait": true
+  },
+  "lien": "https://www.tiktok.com/@az.1.87/video/7723558386679221543",
+  "resultat": "ok",
+  "essais": 1,
+  "quand": "2026-12-26T10:33+00:00",
+  "fait": true
  },
  {
   "cle": "5c357ee9:3",
