@@ -146,13 +146,19 @@
   "campagne": "https://contentrewards.com/c/campaigns/68aeb4d5-c432-432c-92ea-468a5af3b9dd",
   "tiktok": "6b2fbd1766cd9902de8e75cf",
   "titre": "Moment fort à 2:40",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2fbdeebd1bfc68a07adac9"
+  }
  },
  {
   "cle": "809ca64a:5",
   "campagne": "https://contentrewards.com/c/campaigns/68aeb4d5-c432-432c-92ea-468a5af3b9dd",
   "tiktok": "6b2fbd3b058f13d5ecdd482b",
   "titre": "Moment fort à 3:11",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b2fbe1249e587b8772d9b66"
+  }
  }
 ]
