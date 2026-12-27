@@ -338,14 +338,20 @@
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b30eaee012e92aa9854d61f",
   "titre": "Gunfight Breakdown",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b30ebbac3e5689f0129d4b2"
+  }
  },
  {
   "cle": "79034c8d:8",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b30eb28e388a286e90d1d13",
   "titre": "Missed the Crown Win",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b30ebe841763205ef6c0832"
+  }
  },
  {
   "cle": "79034c8d:9",
