@@ -322,5 +322,33 @@
   "reel": {
    "id": "6b30672948444edfab269d6e"
   }
+ },
+ {
+  "cle": "79034c8d:6",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30eab2e388a286e90d1b81",
+  "titre": "Climb & Climb Again",
+  "essai": false
+ },
+ {
+  "cle": "79034c8d:7",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30eaee012e92aa9854d61f",
+  "titre": "Gunfight Breakdown",
+  "essai": false
+ },
+ {
+  "cle": "79034c8d:8",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30eb28e388a286e90d1d13",
+  "titre": "Missed the Crown Win",
+  "essai": false
+ },
+ {
+  "cle": "79034c8d:9",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b30eb51312ed54215ef171d",
+  "titre": "Level 5 Patched!",
+  "essai": false
  }
 ]
