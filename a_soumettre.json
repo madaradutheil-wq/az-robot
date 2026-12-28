@@ -408,34 +408,49 @@
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3242374720ea262a3342b8",
   "titre": "Precision Shot Debate",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3242d13b13c5bdecfb6475"
+  }
  },
  {
   "cle": "9e7488c7:3",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b32425cdccf4a535c2d609b",
   "titre": "3-way standoff",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3242ee3b13c5bdecfb64e6"
+  }
  },
  {
   "cle": "9e7488c7:4",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3242822ea04cebf35eb159",
   "titre": "Surviving a Salt Rifle",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3243082ea04cebf35eb3d2"
+  }
  },
  {
   "cle": "d2dc031d:0",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3243297f5ba6e7dfecce19",
   "titre": "Dead Eye Shot",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3243c81a401921595775aa"
+  }
  },
  {
   "cle": "d2dc031d:1",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3243493e1563bdd48a78fa",
   "titre": "Tail Breaks at 100m!",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b3243e41a4019215957765b"
+  }
  }
 ]
