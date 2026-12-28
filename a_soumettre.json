@@ -382,5 +382,19 @@
   "reel": {
    "id": "6b30ec15ce758b3e443a1d57"
   }
+ },
+ {
+  "cle": "9e7488c7:0",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b3241f6de835aa5e23c48bc",
+  "titre": "Loot Hack Upgrade",
+  "essai": false
+ },
+ {
+  "cle": "9e7488c7:1",
+  "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "tiktok": "6b324211de835aa5e23c4973",
+  "titre": "Combo Weapons Showdown",
+  "essai": false
  }
 ]
