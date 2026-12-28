@@ -458,20 +458,29 @@
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b324367aec99836391d564a",
   "titre": "8-Bit Adventure",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b324402cdb6e4236b2d0630"
+  }
  },
  {
   "cle": "d2dc031d:3",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3243863e1563bdd48a79da",
   "titre": "Mac's Roof Top Car Stunt",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b32441f85e8b43d41117f97"
+  }
  },
  {
   "cle": "d2dc031d:4",
   "campagne": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
   "tiktok": "6b3243ad3e1563bdd48a7a3f",
   "titre": "Chase Scene!",
-  "essai": false
+  "essai": false,
+  "reel": {
+   "id": "6b32444685e8b43d41118042"
+  }
  }
 ]
